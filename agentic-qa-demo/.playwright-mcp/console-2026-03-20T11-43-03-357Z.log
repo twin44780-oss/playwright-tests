@@ -1,0 +1,2 @@
+[   52968ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24

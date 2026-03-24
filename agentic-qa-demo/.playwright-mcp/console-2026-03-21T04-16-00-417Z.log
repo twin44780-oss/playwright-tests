@@ -1,0 +1,24 @@
+[    1096ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   59919ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   64669ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   69240ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   73634ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   78280ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[   92692ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[  102801ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[  108890ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[  115574ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[  122746ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
+[  128850ms] TypeError: Cannot set properties of null (setting 'id')
+    at https://uat-new-thirdpartyadmin.okdollar.org/assets/js/pages/ecommerce-select2.init.js:15:24
